@@ -1,0 +1,235 @@
+class AppConstants {
+  static const String appName = 'Matrimony';
+  static const String tagline = 'Find Your Perfect Match';
+
+  static const List<String> religions = [
+    'Hindu',
+    'Muslim',
+    'Christian',
+    'Sikh',
+    'Buddhist',
+    'Jain',
+    'Parsi',
+    'Jewish',
+    'Other',
+  ];
+
+  static const List<String> maritalStatuses = [
+    'Never Married',
+    'Divorced',
+    'Widowed',
+    'Awaiting Divorce',
+  ];
+
+  static const List<String> educations = [
+    'High School',
+    'Diploma',
+    'Bachelor\'s Degree',
+    'Master\'s Degree',
+    'Doctorate / PhD',
+    'Professional Degree',
+    'Other',
+  ];
+
+  static const List<String> occupations = [
+    'Software Engineer',
+    'Doctor',
+    'Engineer',
+    'Teacher / Professor',
+    'Business Owner',
+    'Government Employee',
+    'Lawyer',
+    'Chartered Accountant',
+    'Banking Professional',
+    'Manager',
+    'Scientist',
+    'Designer',
+    'Nurse',
+    'Pharmacist',
+    'Architect',
+    'Consultant',
+    'Freelancer',
+    'Student',
+    'Homemaker',
+    'Other',
+  ];
+
+  static const List<String> annualIncomes = [
+    'Below 2 Lakh',
+    '2 - 5 Lakh',
+    '5 - 10 Lakh',
+    '10 - 20 Lakh',
+    '20 - 30 Lakh',
+    '30 - 50 Lakh',
+    '50 Lakh - 1 Crore',
+    'Above 1 Crore',
+    'Not Specified',
+  ];
+
+  static const List<String> motherTongues = [
+    'Hindi',
+    'English',
+    'Tamil',
+    'Telugu',
+    'Kannada',
+    'Malayalam',
+    'Marathi',
+    'Bengali',
+    'Gujarati',
+    'Punjabi',
+    'Urdu',
+    'Odia',
+    'Assamese',
+    'Other',
+  ];
+
+  static const List<String> states = [
+    'Andhra Pradesh',
+    'Arunachal Pradesh',
+    'Assam',
+    'Bihar',
+    'Chhattisgarh',
+    'Goa',
+    'Gujarat',
+    'Haryana',
+    'Himachal Pradesh',
+    'Jharkhand',
+    'Karnataka',
+    'Kerala',
+    'Madhya Pradesh',
+    'Maharashtra',
+    'Manipur',
+    'Meghalaya',
+    'Mizoram',
+    'Nagaland',
+    'Odisha',
+    'Punjab',
+    'Rajasthan',
+    'Sikkim',
+    'Tamil Nadu',
+    'Telangana',
+    'Tripura',
+    'Uttar Pradesh',
+    'Uttarakhand',
+    'West Bengal',
+    'Delhi',
+  ];
+
+  // ─── Tamil Nadu Castes (comprehensive) ──────────────────────
+  static const List<String> castes = [
+    // Hindu — Forward Castes
+    'Brahmin - Iyer',
+    'Brahmin - Iyengar',
+    'Brahmin - Smartha',
+    'Chettiar - Nattukottai (Nagarathar)',
+    'Chettiar - Arya Vysya',
+    'Chettiar - Komatti',
+    'Chettiar - Devanga',
+    'Mudaliar - Agamudayar',
+    'Mudaliar - Arcot',
+    'Mudaliar - Saiva',
+    'Mudaliar - Sengunthar',
+    'Mudaliar - Thuluva Vellala',
+    'Pillai - Nair',
+    'Pillai - Saiva',
+    'Pillai - Thuluva Vellala',
+    'Naidu',
+    'Reddiar',
+    'Kshatriya - Raju',
+    'Kshatriya - Nayakar',
+    'Kammavar Naidu',
+
+    // Hindu — Backward Castes
+    'Gounder - Kongu Vellala',
+    'Gounder - Nattar',
+    'Gounder - Vanniya Gounder',
+    'Gounder - Vettuva Gounder',
+    'Thevar - Maravar',
+    'Thevar - Kallar',
+    'Thevar - Agamudayar',
+    'Thevar - Piranmalai Kallar',
+    'Nadar',
+    'Vanniyar - Vanniya Kula Kshatriya',
+    'Vishwakarma',
+    'Yadava - Konar',
+    'Yadava - Idaiyar',
+    'Udayar',
+    'Parkava Kulam',
+    'Senaithalaivar',
+    'Sozhiya Vellalar',
+    'Kallar',
+    'Maravar',
+    'Servai',
+    'Nayakar',
+    'Naicker - Vanniya',
+    'Naicker - Kamma',
+    'Padayachi',
+    'Vellalar',
+    'Saiva Vellalar',
+    'Isai Vellalar',
+    'Kongu Vellalar',
+    'Karaikkattu Vellalar',
+    'Pandaram',
+    'Sengunthar / Kaikolar',
+    'Devendra Kula Vellalar',
+
+    // Hindu — Most Backward Castes
+    'Ambalakarar',
+    'Boyar',
+    'Moopanar',
+    'Ottar',
+    'Pannaiyar',
+    'Kuravar',
+    'Irular',
+    'Pulavar',
+    'Valayar',
+
+    // Hindu — Scheduled Castes
+    'Adi Dravidar',
+    'Pallar',
+    'Paraiyar',
+    'Chakkiliyar',
+    'Arunthathiyar',
+    'Kuravan',
+
+    // Hindu — Scheduled Tribes
+    'Irula',
+    'Kattunayakan',
+    'Kota',
+    'Kurumba',
+    'Paniya',
+    'Toda',
+
+    // Muslim
+    'Rowther',
+    'Labbai',
+    'Marakayar',
+    'Lebbai',
+    'Dekkani',
+    'Syed',
+    'Sheikh',
+    'Pathan',
+    'Mughal',
+    'Muslim - Other',
+
+    // Christian
+    'Roman Catholic',
+    'CSI (Church of South India)',
+    'Pentecost',
+    'Lutheran',
+    'Nadar Christian',
+    'Dalit Christian',
+    'Latin Catholic',
+    'Syro-Malabar Catholic',
+    'Christian - Other',
+
+    // Jain
+    'Jain - Digambar',
+    'Jain - Svetambar',
+
+    // Other
+    'Other',
+    'Inter-Caste',
+    'No Caste / No Bar',
+  ];
+}

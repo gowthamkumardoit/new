@@ -1,0 +1,6 @@
+export { SchoolOSProvider, useSchoolOS, useIsModuleEnabled } from './SchoolOSProvider'
+export { AuthProvider, useAuth, useRequireRole } from './auth/index'
+export { initializeFirebase, getFirebaseApp, getFirebaseAuth, getFirebaseDb, getFirebaseStorage } from './firebase'
+export { SchoolOSEvents } from './events'
+export { defaultTheme, mergeTheme, applyThemeToCSSVars } from './theme'
+export type { SchoolOSUser, UserRole, School, Attachment, SchoolOSModuleId, SchoolOSTheme, SchoolOSConfig, StudentProfile, TeacherProfile, ParentProfile, TutorProfile } from './types'

@@ -1,0 +1,43 @@
+# Windows system folders
+$RECYCLE.BIN/
+System Volume Information/
+
+# Credentials
+google-services.json
+*.key
+*.pem
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle
+.gradle/
+
+# Firebase/Service account credentials
+service-account*.json
+firebase-adminsdk*.json
+*credentials*.json
+
+# Embedded repo (has its own remote)
+schoolOS/apps/web/

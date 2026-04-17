@@ -1,0 +1,87 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Only authenticated users can access any data
+    function isAuthed() {
+      return request.auth != null;
+    }
+
+    match /accounts/{accountId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /strategies/{strategyId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /deployments/{deploymentId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /trade_logs/{logId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /settings/{docId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /notifications/{notifId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /subscriptions/{userId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /payments/{paymentId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /alert_preferences/{userId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /journal_entries/{entryId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /telegram_channels/{channelId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /trade_calls/{callId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /channel_members/{memberId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /referral_codes/{codeId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /referrals/{refId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /referral_rewards/{rewardId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /paper_accounts/{accountId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /paper_orders/{orderId} {
+      allow read, write: if isAuthed();
+    }
+
+    match /paper_positions/{positionId} {
+      allow read, write: if isAuthed();
+    }
+  }
+}

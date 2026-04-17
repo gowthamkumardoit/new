@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd \"e:/dhan-options-dashboard/dhan-options-dashboard/firestore.rules\")"
+    ]
+  }
+}

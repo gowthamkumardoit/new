@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://dhanhq.co/docs/v2/expired-options-data/\")",
+      "Bash(curl -s \"https://dhanhq.co/docs/v2/historical-data/\")",
+      "Bash(node -e ':*)",
+      "Bash(npx tsc:*)",
+      "Bash(find '/e/dhan-options-dashboard/dhan-options-dashboard' -type f \\\\\\( -name \"*.tsx\" -o -name \"*.ts\" \\\\\\) ! -path \"*/node_modules/*\" ! -path \"*/.next/*\" -exec grep -l \"option.*chain\\\\|OC.*analysis\\\\|oi.*analysis\" {} \\\\;)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)"
+    ]
+  }
+}
